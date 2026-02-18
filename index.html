@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinamikus táblázat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="container">
+        <label for="sorok">Sorok száma:</label>
+        <input type="number" id="sorokszama" value="3" oninput="frissit()">
+
+        <label for="oszlopok">Oszlopok száma:</label>
+        <input type="number" id="oszlopokszama" value="3" oninput="frissit()"><br>
+
+        <input type="checkbox" id="cellakosszezaras" onchange="frissit()">
+        <label for="osszezaras">Cellák összezárása</label><br>
+
+        <label for="vastagsag">Keret vastagság</label>
+        <input type="range" id="keretvastagsag" min="1" max="20" value="4" oninput="frissit()"><br>
+        <input type="button" onclick="frissit()" value="Felvesz">
+    </div>
+
+    <div id="tablahely"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
